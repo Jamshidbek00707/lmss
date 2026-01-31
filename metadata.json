@@ -1,0 +1,7 @@
+{
+  "name": "Uygonish Leaders Academy - LMS",
+  "description": "A comprehensive homework monitoring and mentorship platform for leadership students, featuring multi-role access, 30-day task tracking, and academic analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
